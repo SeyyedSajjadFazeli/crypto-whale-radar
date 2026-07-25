@@ -348,7 +348,7 @@ st.markdown(f"""
 # اشتراک‌گذاری در تلگرام
 share_text = f"🐋 {txt['title']} ({asset_option})\n💵 {txt['live_price']}: ${last_price:,.2f}\n📊 {txt['netflow']}: ${net_flow:,.0f}\n🤖 {ai_signal}"
 encoded_text = urllib.parse.quote(share_text)
-telegram_url = f"https://t.me/share/url?url=https://github.com/your-username/whale-radar&text={encoded_text}"
+telegram_url = f"https://t.me/share/url?url=https://https://github.com/SeyyedSajjadFazeli/crypto-whale-radar&text={encoded_text}"
 
 with st.sidebar:
     st.divider()
